@@ -1,0 +1,49 @@
+# Parkonia Kasse 2026 – Compact Edition
+
+Optimierte Offline-Kassenapp für das Parkonia Festival.
+Läuft auf älteren iPads (z. B. iPad Mini 2 mit iOS 12.5.8) und benötigt keine Internetverbindung.
+
+## Installation
+
+1. ZIP-Datei entpacken.
+2. `index_angepasst_v3.html` auf das iPad kopieren.
+3. Die HTML-Datei in Safari öffnen.
+4. Für die beste Darstellung das Gerät im Querformat verwenden.
+
+## Änderungen gegenüber der Originalversion
+
+- Favoritenleiste entfernt.
+- Zahlungsart „Depot“ entfernt.
+- Depot-Tasten (+2.– / −2.–) bleiben erhalten.
+- Admin-Passwort wird nicht mehr angezeigt.
+- Admin-Passwort geändert auf: `Parkonia`.
+
+## Funktionen
+
+- Produktkategorien
+- Warenkorb mit Mengenanpassung
+- Depot hinzufügen/abziehen
+- Zahlungsarten:
+  - Bar
+  - TWINT
+  - Karte
+- Tagesstatistik
+- Bestseller-Auswertung
+- CSV-Export
+- Tagesabschluss / Reset
+
+## Adminbereich
+
+Admin öffnen → Passwort eingeben.
+
+Passwort:
+`Parkonia`
+
+## Datenspeicherung
+
+Verkäufe und Bonnummern werden lokal im Browser gespeichert (Local Storage).
+Beim Zurücksetzen des Tagesabschlusses werden diese Daten gelöscht.
+
+## Hinweis
+
+Die gesamte App besteht aus einer einzigen HTML-Datei und eignet sich daher besonders für ältere Geräte ohne zusätzliche Abhängigkeiten.
